@@ -26,6 +26,8 @@ The estimated course percentage is **73%**. A simple average of 80 and 70 would 
 
 If a component is marked out of a different maximum, normalise it first: **component percentage = marks obtained / maximum marks × 100**. For example, 40/50 becomes 80%. Do not apply the weightage twice if a statement already shows weighted contributions.
 
+Students comparing distance-learning options can also explore [DU SOL](https://dusol.distanceeducationlearning.com/){same-tab}.
+
 ## How IGNOU Marks Are Calculated
 
 Your course may include assignments, theory examinations, practical work, projects or other assessments. Identify the required components and their weightages from the applicable guide before combining marks.
@@ -121,6 +123,11 @@ When entering a result on an application form, use the university's result and t
 - BANM-163 January 2026 assignment booklet:an official example documenting 30:70 weightage.
 
 Use this guide and calculator to understand and estimate your marks. The university's official result and the evaluation scheme for your programme determine your final academic record.
+
+
+For another distance-university guide, see [Delhi University SOL guide](https://dusol.distanceeducationlearning.com/blog/delhi-university-sol-guide){same-tab}.
+
+You can also review [popular DU SOL courses](https://dusol.distanceeducationlearning.com/blog/most-popular-du-sol-courses){same-tab}.
 
 ## Frequently Asked Questions
 

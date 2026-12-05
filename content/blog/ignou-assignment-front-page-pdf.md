@@ -40,6 +40,8 @@ As per the IGNOU assignment paper format, the first page of the assignment shoul
 
 These fields are the backbone of the first page of the IGNOU assignment, therefore spelling, codes and numbers must be checked carefully before submission.
 
+Students comparing distance-learning options can also visit [Delhi University SOL online](https://dusol.distanceeducationlearning.com/){same-tab}.
+
 ## How to Fill IGNOU Assignment Front Page
 
 Correct completion of assignment front page requires entering the information in the respective fields as shown in the student’s official IGNOU documents.
@@ -200,6 +202,11 @@ Following these points reduces avoidable errors in the IGNOU assignment paper fo
 ## Conclusion
 
 IGNOU assignment paper format should begin with a clear front page giving details of the student, programme, course, study centre, etc. If you want to download the IGNOU front page in pdf, front page in Hindi, first page or want a filled front page sample, then you have to use the front page in pdf format that is specific to your programme. Ensure you follow the most recent submission guidelines before inserting the first page.
+
+DU SOL students can also check [DU SOL assignment submission](https://dusol.distanceeducationlearning.com/blog/du-sol-assignment-submission){same-tab}.
+
+
+For an overview of another distance-learning university, see [Delhi University SOL guide](https://dusol.distanceeducationlearning.com/blog/delhi-university-sol-guide){same-tab}.
 
 ## Frequently Asked Questions About IGNOU Assignment Front Page
 

@@ -131,7 +131,13 @@ export default function Home() {
               Learn from Global &amp; India&apos;s Most Prestigious Institutions
             </h2>
             <p className="text-[15px]">
-              Compare approvals, fees and programmes before you commit.
+              Compare approvals, fees and programmes before you commit. Explore{" "}
+              <a
+                className="font-semibold text-blue underline underline-offset-4"
+                href="https://dusol.distanceeducationlearning.com/">
+                DU SOL (Delhi University SOL)
+              </a>{" "}
+              for its distance and online programme information.
             </p>
           </div>
           <UniStrip />

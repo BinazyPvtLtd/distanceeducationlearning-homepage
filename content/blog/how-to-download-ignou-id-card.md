@@ -15,6 +15,8 @@ The ignou identity card download is completed online through the student accoun
 | Official Portal | IGNOU Student Portal |
 | Purpose | Student identification and academic services |
 
+Students comparing distance-learning options can also visit [DU SOL distance education](https://dusol.distanceeducationlearning.com/){same-tab}.
+
 ## How to Download IGNOU ID Card Online?
 
 Downloading an IGNOU identity card typically requires accessing the Student Portal, signing into your student account, finding the ID‑card area, downloading the card, and storing a digital version.
@@ -171,6 +173,11 @@ Once downloaded, store the image of the ignou id card file in your cloud storage
 ## Conclusion
 
 The steps to download an Indira Gandhi National Open University (IGNOU) Id card are made easier through the IGNOU Samarth Student Portal after entry. Students can use theIGNOU Id card login credentials on your account to download the ID card, keep a copy of the ID card on your device, and carry the printed copy. Online downloading may include an enrollment number in the student record, but the University suggests using a Student Portal account rather than downloading your account using an enrollment-number-based method.
+
+For an overview of another distance university, see [Delhi University SOL guide](https://dusol.distanceeducationlearning.com/blog/delhi-university-sol-guide){same-tab}.
+
+
+You can also review [DU SOL admission](https://dusol.distanceeducationlearning.com/blog/du-sol-admission){same-tab}.
 
 ## FAQs About IGNOU Identity Card Download
 

@@ -144,6 +144,8 @@ A merit list is prepared as per the admission rules and allows decisions on admi
 
 Candidates are to use their GUJCET scores and related merit to participate in the admission process. They are to check the courses and colleges, make and rank their choices, analyze the allotment results and in a stipulated time, send the required documents and fee.
 
+Students comparing further study options can also explore [DU SOL distance education](https://dusol.distanceeducationlearning.com/){same-tab}.
+
 ## What If There Is an Error in GUJCET Result 2026?
 
 Candidates do not have to ignore inconsistencies in the personal details provided, missing or wrong marks. Candidates are requested to retain a copy of their result and apply to the concerned GSEB office/authority through proper channel.
@@ -187,6 +189,10 @@ Candidates should keep the following points in mind after checking their GUJCET 
 ## Conclusion
 
 The result for GUJCET 2026 was released on 4 May 2026. Candidates are required to check their GUJCET result and download their GUJCET scorecard for further consideration and to retain a copy. Candidates should abide by the instructions and schedule for counselling and other admission related formalities. Merely checking GUJCET results is not enough, candidates should complete the other admission process as well in order to take admission through GUJCET.
+
+For another admission option, see [DU SOL admission 2026](https://dusol.distanceeducationlearning.com/blog/du-sol-admission){same-tab}.
+
+You can also explore [popular DU SOL courses](https://dusol.distanceeducationlearning.com/blog/most-popular-du-sol-courses){same-tab}.
 
 ## GUJCET Result 2026 FAQs
 

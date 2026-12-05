@@ -2,18 +2,19 @@ import ignouAssignmentImage from "@/public/assets/ignou-assignment-front-page.we
 import ignouIdCardImage from "@/public/assets/ignou-id-card.webp";
 import madrasMbaImage from "@/public/assets/madras-university-distance-mba.webp";
 import abcIdCardImage from "@/public/assets/abc-id-card.webp";
-import ignouMarksheetImage from "@/public/assets/How to Download IGNOU Marksheet Online.webp";
-import aocRecruitmentImage from "@/public/assets/aoc-recruitment.webp";
-import gujcetResultImage from "@/public/assets/GUJCET Result 2026 Check Result and  Scorecar.webp";
+import ignouMarksheetImage from "@/public/assets/How to Download IGNOU Marksheet Online 2026.webp";
+import aocRecruitmentImage from "@/public/assets/aoc.webp";
+import gujcetResultImage from "@/public/assets/GUJCET Result 2026 Check Result .webp";
 import amityStudentLoginImage from "@/public/assets/amity.webp";
 import igpercentage from "@/public/assets/ignou-percentage_11zon.webp";
-import openUniversitiesKolkataImage from "@/public/assets/open-universities-kolkata_11zon.webp";
+import openUniversitiesKolkataImage from "@/public/assets/kolkata.webp";
 import submitIgnouAssignmentImage from "@/public/assets/submit-ignou-assignment_11zon.webp";
-import aktuOddSemesterImage from "@/public/assets/aktu-odd-semester-admit-card_11zon.webp";
-import BabasahebImage from "@/public/assets/ambedkar.webp";
+import aktuOddSemesterImage from "@/public/assets/AKTU Admit Card.webp";
+import BabasahebImage from "@/public/assets/dr.webp";
+import ignouExamFormImage from "@/public/assets/IGNOU Exam Form December.webp";
 
 export const BLOG_SITE_URL = "https://distanceeducationlearning.com";
-export const BLOG_UPDATED_AT = "2026-10-14";
+export const BLOG_UPDATED_AT = "2026-12-05";
 
 export function formatBlogDate(date: string) {
   return new Intl.DateTimeFormat("en-IN", {
@@ -513,6 +514,44 @@ export const blogPosts: BlogPost[] = [
     },
     publishedAt: "2026-11-23",
     updatedAt: "2026-11-23",
+  },
+  {
+    slug: "ignou-exam-form-december",
+    title: "IGNOU Exam Form December 2026: Last Date, Fees & Apply",
+    metaTitle: "IGNOU Exam Form December 2026: Last Date, Fees & Apply",
+    description:
+      "Check the IGNOU exam form last date 2026 for December TEE, exam fees, eligibility, application process, late fees, and steps to submit the examination form online.",
+    keywords: [
+      "ignou exam form last date",
+      "ignou exam fees last date 2026",
+      "ignou examination form last date 2026",
+      "ignou exam form 2026",
+      "last date of ignou exam form 2026",
+      "ignou exam fee december 2026",
+      "ignou exam form last date 2026 december",
+      "ignou examination form dec 2026",
+      "ignou exam form december 2026 last date",
+      "ignou december exam form last date",
+      "ignou examination form december 2026",
+      "ignou form fill up date 2026",
+      "ignou ma exam form",
+      "ignou dec 2026 exam form",
+    ],
+    category: "Student Guides",
+    bannerTitle: "IGNOU Exam Form December 2026",
+    gradient: "from-[#164e63] to-[#2563eb]",
+    image: {
+      src: ignouExamFormImage.src,
+      alt: "IGNOU exam form December 2026 last date, fees and application guide",
+    },
+    quickAnswer:
+      "Final date for submission of exam form for December 2026 TEE IGNOU: Dear students, below given is the final date to be submitted for December 2026 TEE exam form of Indira Gandhi National Open University (IGNOU) is given below, which the students must abide by. IGNOU December 2026 TEE declaration was announced in the official schedule and calendar of IGNOU. According to this, the students had to submit the exam form for the December 2026 TEE by 7 October 2026, and later, with the late fee by 15 October 2026. But now, as of 22 October 2026, both deadlines are over.",
+    source: {
+      label: "IGNOU December 2026 TEE notices",
+      href: "https://www.ignou.ac.in/announcements/0?nav=6",
+    },
+    publishedAt: "2026-12-05",
+    updatedAt: "2026-12-05",
   },
 ];
 

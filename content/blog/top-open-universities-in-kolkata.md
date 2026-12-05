@@ -81,6 +81,8 @@ Compare these factors before selecting a distance college in Kolkata:
 * Examination arrangements and learner support.
 * Application deadlines and admission procedures.
 
+Another open-university option to compare is [Delhi University SOL](https://dusol.distanceeducationlearning.com/blog/delhi-university-sol-guide){same-tab}.
+
 ## Popular Courses Offered Through Distance Education in Kolkata
 
 Availability of the course would vary from academic session to an institution. Also, students are required to check if their targeted course is being offered in the mode of learning they desire.
@@ -166,6 +168,14 @@ Recognition of an institution shall not be deemed to be approval of any course o
 ## Conclusion
 
 Distance learning colleges in Kolkata give an opportunity for a degree program through distance learning mode. When we are choosing from a wide range of courses, you should compare courses, study centers, fee structure, learner support services and course accreditation. We have to check all the latest advertisements for admission through the official university website.
+
+For current DU SOL admission information, see [DU SOL admission 2026](https://dusol.distanceeducationlearning.com/blog/du-sol-admission){same-tab}.
+
+
+You can also explore [popular DU SOL courses](https://dusol.distanceeducationlearning.com/blog/most-popular-du-sol-courses){same-tab}.
+
+
+For another distance-learning option, visit [DU SOL distance education](https://dusol.distanceeducationlearning.com/){same-tab}.
 
 ## FAQs About Open Universities in Kolkata
 

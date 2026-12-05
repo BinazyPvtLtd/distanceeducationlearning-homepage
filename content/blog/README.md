@@ -40,6 +40,7 @@ accepts the format.
 | IGNOU percentage calculation | Authored from the supplied SEO outline | 1CtsyolvRhjrAkIGswkA6IsmEUtCwpHq4YgO1Edp_MdM |
 | AKTU admit card | 1mv_4NjfcJWZHsA1g3Agqw06qnIUFRRWqm01kTRZLbNE | 1YC34m3OdrXRnnRFFGOINuKCt9o4F83bxuXx-KydBo1U |
 | Dr. Babasaheb Ambedkar Open University courses | Authored from the supplied SEO outline | 1Ccj90wp9BF79AYTrlpUlHCuAhqbLbV6ZGwSpqfyJoUQ |
+| IGNOU December exam form | 1lljPFfiGP25uLgcGYqPGLpR35XPBCUZedVJ93rN62xc | 1MoyGOZ1yEzrfvC1AklcuZ4aUAmAUq2SOHOcT7irI9To |
 
 The IGNOU percentage guide is dated 31 October 2026. Both tracker links point
 to the same SEO outline, so the article was authored from that outline rather
@@ -60,3 +61,7 @@ clarifies that saving an online grade card does not replace the original markshe
 The BAOU courses guide is authored from its supplied SEO outline. Programme
 availability, eligibility, fees and admission dates are described as course- and
 session-specific and should be confirmed in BAOU's latest official prospectus.
+The IGNOU December exam form guide follows its linked content document and SEO
+wireframe. Its dates and current status were updated to 5 December 2026 using
+IGNOU and Government of India notices; the linked draft's October status is no
+longer current.

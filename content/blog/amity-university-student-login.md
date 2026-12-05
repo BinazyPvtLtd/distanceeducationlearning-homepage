@@ -20,6 +20,8 @@ The following table summarises the main details of the Amity student portal.
 
 The services and interface of the portal may vary based on your program, your account type or university updates. Therefore you should use the latest and official Amity Online website and choose the login option that corresponds to your enrollment.
 
+Students comparing online and distance-learning options can also visit [DU SOL online admission](https://dusol.distanceeducationlearning.com/){same-tab}.
+
 ## What Is Amity Online Student Login?
 
 To access your Amity Online Student Account and utilize the online learning resources of Amity University, you need to log in. After signing in, students can view available academic services, course content and programme related communications.
@@ -252,6 +254,10 @@ These measures help protect academic information and reduce avoidable access pro
 ## Conclusion
 
 The Amity Online Student Login portal gives registered students the opportunity to access their academic dashboards, courses, and other services. New students may have to complete registration/account activation while existing students can log in with their registered details. Forgotten passwords and several login attempts should be handled using the official procedures, or university support should be contacted. Always log in to the correct Amity student portal through the official site. Keep your account details safe.
+
+For another university’s online and distance course options, see [online & distance courses with fees](https://dusol.distanceeducationlearning.com/blog/du-sol-online-distance-courses-admission-fees){same-tab}.
+
+For an overview of DU SOL, see [Delhi University SOL guide](https://dusol.distanceeducationlearning.com/blog/delhi-university-sol-guide){same-tab}.
 
 ## Amity Online Student Login FAQs
 

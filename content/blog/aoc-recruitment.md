@@ -19,6 +19,8 @@ The following overview outlines key information about AOC Army Recruitment 202
 | Application Dates | 2026 dates not officially verified |
 | Official Portal | Army Ordnance Corps recruitment portal |
 
+Readers exploring study options alongside job preparation can also visit [Delhi University SOL online](https://dusol.distanceeducationlearning.com/){same-tab}.
+
 ## AOC Recruitment 2026 Notification
 
 The official AOC Recruitment Notification contains the following key points of the Recruitment Drive; vacancies, post name, required education qualification, age limit, application date, exam, and salary. So, the official advertisement which is given below is for the previous recruitment drive, it is not the Indian Army AOC Recruitment Notification 2026. The official advertisement number is given below AOC/CRC/2024/OCT/AOC-03.
@@ -240,6 +242,10 @@ Candidates must apply online before advancing in AOC Recruitment 2026.
 ## Conclusion
 
 It is important to check the application steps, 2615 vacancy, dates and others for AOC Recruitment 2026 before applying as these are speculations and not confirmed official notice released for 2026. The positions for Group C posts, salary band, eligibility for all such requirements have been described in previous advertisements for AOC, but it should not be deemed to be the standard to follow for this vacancy cycle as well. Candidates seeking to apply for Indian Army AOC Recruitment 2026 are recommended to get information about vacancy details, application process, fee, pay scale, exam pattern, latest news, and last date from the official website to avoid mistakes made by unofficial sources.
+
+For online and distance courses that can be compared with job preparation, see [DU SOL online & distance courses](https://dusol.distanceeducationlearning.com/blog/du-sol-online-distance-courses-admission-fees){same-tab}.
+
+You can also review [DU SOL BA admission](https://dusol.distanceeducationlearning.com/blog/du-sol-ba-admission){same-tab}.
 
 ## AOC Recruitment 2026 FAQs
 

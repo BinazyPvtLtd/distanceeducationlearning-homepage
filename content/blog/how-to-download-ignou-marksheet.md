@@ -20,6 +20,8 @@ Downloading the 2026 IGNOU marksheet entails two connected steps: first, viewing
 
 An electronic result can be used to confirm academic records, yet students should not assume that a downloaded grade slip can fully substitute the official marksheet.
 
+Students comparing distance-learning options can also explore [DU SOL online admission](https://dusol.distanceeducationlearning.com/){same-tab}.
+
 ## Can I Download IGNOU Marksheet Online?
 
 Students can view their IGNOU results & grades card over the internet. But, the details for which the result is viewed is not the same for which marks sheet download. The process for downloading the marksheet should begin with the searching of relevant academic records for download of the marksheet.
@@ -195,6 +197,10 @@ Students should act before finalizing the IGNOU 2026 marksheet download
 ## Conclusion
 
 The steps are to verify the online result and grade card and to ensure that all the requirements of the programme have been met. Students can gauge their performances in the programme by the grade card, and the original marks are issued to the students following the document processing and delivery method for the marksheet. Students of IGNOU eagerly awaiting the IGNOU final marksheet should confirm the status of the IGNOU marksheet and whether or not it has been dispatched. If it has not been sent, the student is asked to contact the appropriate university authority. The results of the December 2026 Term-End Examination must be checked out only after the exam is over and the results are available.
+
+For exam-centre information at another university, see [DU SOL exam centre address](https://dusol.distanceeducationlearning.com/blog/du-sol-exam-centre-address){same-tab}.
+
+For another university guide, see [Delhi University SOL guide](https://dusol.distanceeducationlearning.com/blog/delhi-university-sol-guide){same-tab}.
 
 ## IGNOU Marksheet Download 2026 FAQs
 

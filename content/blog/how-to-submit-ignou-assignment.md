@@ -26,6 +26,8 @@ Make a title page with the course details and student details specified by the u
 
 Read and double check your responses and spelling to make sure they are correct. Your enrollment number, programme title and course code. Keep a photocopy/scan of the assignment and a record of submission.
 
+Students comparing distance-learning options can also see [DU SOL online admission](https://dusol.distanceeducationlearning.com/){same-tab}.
+
 ## How to Prepare IGNOU Assignment Cover Page
 
 The cover page includes the information related to the student, the programme and the task submitted. Follow the prescribed format as given by IGNOU or the respective educational institution.
@@ -176,6 +178,11 @@ These techniques will make it easier to prepare and turn in IGNOU assignments.
 ## Conclusion
 
 To submit an IGNOU assignment on time you need to answer the IGNOU assignment with proper citations and references in accordance with assignment standards. You also need to check the submission date and follow the steps for submitting the assignment through online or offline medium. You need to get your upcoming assignment questions on the given topic having the valid code of your course and take a piece of relevant information and proof of submission.
+
+Students at another university can check [DU SOL assignment submission](https://dusol.distanceeducationlearning.com/blog/du-sol-assignment-submission){same-tab}.
+
+
+For exam-centre information at another university, see [DU SOL exam centre address](https://dusol.distanceeducationlearning.com/blog/du-sol-exam-centre-address){same-tab}.
 
 ## FAQs About IGNOU Assignment Submission
 

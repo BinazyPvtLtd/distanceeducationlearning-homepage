@@ -12,6 +12,8 @@ An ABC ID is not the same as a physical college ID. The ABC ID means something d
 
 The full form of ABC ID is Academic Bank of Credits, and APAAR stands for Automated Permanent Academic Account Registry. ABC is a framework for credit management, and APAAR offers a unified student identity with ABC.
 
+Students comparing distance-learning options can also visit [Delhi University SOL online](https://dusol.distanceeducationlearning.com/){same-tab}.
+
 ## What Is ABC ID Number?
 
 The ABC number or ABC ID number is the student’s academic account number in the ABC system. Students may be required to provide their ABC number or ABC ID number while processing admissions, credit transfer or other academic activities. The current official information states that APAAR is a student ID number that is unique to the student and is 12 digits in length, linked to ABC. Therefore, students are to use the number in their official academic profile, card, or academic ID rather than generate a number themselves.
@@ -123,6 +125,11 @@ Students must check their name, date of birth, and academic information as well 
 ## Conclusion
 
 So, what is ABC id? It is the academic identity associated with the Academic Bank of Credits, in the current digital ecosystem integrating ABC with APAAR and DigiLocker. Knowing the ABC ID full form, ABC ID meaning, ABC ID number, identity value and process of registration and download are essential for students dealing with admissions, credit transfers and academic record. Students should review their personal and institutional information before creating their accounts and access their documents via the official platforms only. They should also review the official platforms before registration and verification.
+
+DU SOL students can also read the [Delhi University SOL guide](https://dusol.distanceeducationlearning.com/blog/delhi-university-sol-guide){same-tab}.
+
+
+You can also review [DU SOL admission](https://dusol.distanceeducationlearning.com/blog/du-sol-admission){same-tab}.
 
 ## Frequently Asked Questions
 

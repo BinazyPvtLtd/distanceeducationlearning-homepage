@@ -20,6 +20,7 @@ export type BlogContent = {
 export function plainText(text: string) {
   return text
     .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/\{same-tab\}/g, "")
     .replace(/[*`]/g, "")
     .replace(/\\([.\-])/g, "$1")
     .trim();
@@ -139,4 +140,3 @@ export const getBlogContent = cache(async (slug: string) => {
   );
   return parseContent(markdown);
 });
-

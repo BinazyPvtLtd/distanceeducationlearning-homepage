@@ -20,6 +20,8 @@ The following table summarises the basic structure of Madras University distance
 
 The Institute of Distance Education currently provides an MBA/MCA admission application, online fee payment and online study-material facilities through its official website.
 
+Students comparing distance MBA options can also explore [DU SOL](https://dusol.distanceeducationlearning.com/){same-tab}.
+
 ## Madras University Distance MBA Admission
 
 Madras University MBA admission is handled by the Institute of Distance Education MBA admission portal. To apply, candidates will have to fill out the registration form, choose their desired course, enter their personal and educational details, upload the relevant documents and pay the registration fee before submitting the form. The IDE website today clearly lists the MBA/MCA admission form and online payment links for the 2026 batch.
@@ -41,6 +43,8 @@ The current IDE website advises students to use the official IDE online payment 
 The eligibility criteria for the Madras University distance education MBA admission are as follows: The applicants shall have to pass out from a university/college of any kind, and in special circumstances, as per the requirements of the Institute of Distance Education (IDE). Students from any academic discipline can also apply provided he/she satisfies the requirements of the admission eligibility. The final eligible criteria can be confirmed from the prospectus, and the rules for admission change every academic year.
 
 Past searches like "Madras University MBA admission 2024" and "Madras University distance education admission 2021" are related to the past academic year and must not be used for application.
+
+For a comparison of eligibility and admission requirements, see [DU MBA admission requirements](https://dusol.distanceeducationlearning.com/blog/du-mba-admission-requirements){same-tab}.
 
 ## Madras University Distance Education MBA Fees
 
@@ -97,6 +101,8 @@ Madras University distance education and online-learning terminology can overla
 
 The current IDE website identifies MBA/MCA admissions under its distance education admission system. It also provides online PCP classes and web-based learning resources.
 
+For another university’s MBA option, see [DU SOL MBA](https://dusol.distanceeducationlearning.com/blog/du-sol-mba){same-tab}.
+
 ## Madras University Correspondence Courses
 
 The correspondence courses of Madras University are similar to other distance learning programs where students have the freedom to learn at their own pace and in the comfort of their own environment. The MBA is offered in this program as well as undergraduate, postgraduate diplomas and certificates.
@@ -135,6 +141,9 @@ As of July 29, 2026, admissions for 2026 are open, the website states. It reques
 ## Conclusion
 
 Madras University distance education has many benefits. One of them is providing MBA through the Institute of Distance Education with online facilities like admission and fee payment, access of study material, PCP and exam services. Core management is taught along with Finance, Marketing, HR and Systems. The latest admission and fee information should be checked on the official IDE portal. However, before applying for admission, candidates are required to check the Madras University distance education prospectus for latest eligibility information, fee structure and subject codes.
+
+
+Readers considering postgraduate study at another university can also review [DU SOL PG admission for non-DU students](https://dusol.distanceeducationlearning.com/blog/du-sol-pg-admission-for-non-du-students){same-tab}.
 
 ## Frequently Asked Questions
 

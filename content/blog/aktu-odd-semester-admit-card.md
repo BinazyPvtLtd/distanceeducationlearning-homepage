@@ -181,6 +181,14 @@ Students are instructed to visit the official website of AKTU and the relevant e
 
 AKTU admit card for 2026 is a necessary document for those students who can give the intervention of the odd semester exam. The candidates need to visit the official portal as well as ERP portal according to the latest notifications and instructions. The candidates need to cross-check their hall ticket, date and venue of the examination, and other details before giving the intervention of the exam.
 
+Students comparing distance-learning options can also visit [DU SOL](https://dusol.distanceeducationlearning.com/){same-tab}.
+
+
+For exam-centre information at another university, see [DU SOL exam centre address](https://dusol.distanceeducationlearning.com/blog/du-sol-exam-centre-address){same-tab}.
+
+
+You can also explore [popular DU SOL courses](https://dusol.distanceeducationlearning.com/blog/most-popular-du-sol-courses){same-tab}.
+
 ## FAQs: AKTU Admit Card 2026
 
 ### 1. What is the official website to download the AKTU admit card 2026?

@@ -5,7 +5,8 @@ import type { ContentBlock } from "@/lib/blogContent";
 // rendered as text, and links are restricted to web URLs and local paths.
 export function InlineText({ text }: { text: string }) {
   const parts: ReactNode[] = [];
-  const token = /\*\*(.+?)\*\*|`([^`]+)`|\[([^\]]+)\]\(([^\s)]+)\)/g;
+  const token =
+    /\*\*(.+?)\*\*|`([^`]+)`|\[([^\]]+)\]\(([^\s)]+)\)(\{same-tab\})?/g;
   let offset = 0;
   let match: RegExpExecArray | null;
   while ((match = token.exec(text))) {
@@ -26,6 +27,7 @@ export function InlineText({ text }: { text: string }) {
       );
     else {
       const href = match[4];
+      const sameTab = Boolean(match[5]);
       const safe =
         /^https?:\/\//i.test(href) ||
         /^\/(?!\/)/.test(href) ||
@@ -37,11 +39,11 @@ export function InlineText({ text }: { text: string }) {
             href={href}
             download={href.startsWith("/downloads/") ? true : undefined}
             className="break-words font-medium text-blue-strong underline decoration-blue/30 underline-offset-4 hover:decoration-blue-strong"
-            {...(/^https?:\/\//i.test(href)
+            {...(/^https?:\/\//i.test(href) && !sameTab
               ? { target: "_blank", rel: "noopener noreferrer" }
               : {})}>
             {match[3]}
-            {/^https?:\/\//i.test(href) && (
+            {/^https?:\/\//i.test(href) && !sameTab && (
               <span className="sr-only"> (opens in a new tab)</span>
             )}
           </a>
