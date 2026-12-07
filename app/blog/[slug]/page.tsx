@@ -183,10 +183,12 @@ export default async function BlogArticlePage({ params }: Props) {
           <div className="mb-6">
             <BlogBanner post={post} featured />
           </div>
-          <div className="mb-7 rounded-lg border-l-4 border-blue-strong bg-tint px-5 py-4 text-[15px] leading-relaxed text-slate-700">
-            <strong className="text-ink">Quick answer: </strong>
-            {post.quickAnswer}
-          </div>
+          {post.quickAnswer && (
+            <div className="mb-7 rounded-lg border-l-4 border-blue-strong bg-tint px-5 py-4 text-[15px] leading-relaxed text-slate-700">
+              <strong className="text-ink">Quick answer: </strong>
+              {post.quickAnswer}
+            </div>
+          )}
           <details className="mb-7 rounded-lg border border-line min-[900px]:hidden">
             <summary className="cursor-pointer px-4 py-3 text-sm font-semibold text-ink">
               On this page
@@ -208,7 +210,7 @@ export default async function BlogArticlePage({ params }: Props) {
             <IgnouPercentageCalculator />
           )}
           <ArticleContent blocks={content.blocks} />
-          <ArticleFaqs faqs={content.faqs} />
+          <ArticleFaqs faqs={content.faqs} title={content.faqTitle} />
           <div className="my-9">
             <BlogCta />
           </div>

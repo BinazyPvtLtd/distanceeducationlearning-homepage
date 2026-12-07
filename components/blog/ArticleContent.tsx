@@ -156,14 +156,16 @@ export default function ArticleContent({ blocks }: { blocks: ContentBlock[] }) {
 
 export function ArticleFaqs({
   faqs,
+  title = "Frequently Asked Questions",
 }: {
   faqs: { question: string; answer: string }[];
+  title?: string;
 }) {
   if (!faqs.length) return null;
   return (
     <section aria-labelledby="frequently-asked-questions" className="mt-10">
       <h2 id="frequently-asked-questions" className="mb-5 text-2xl">
-        Frequently Asked Questions
+        {title}
       </h2>
       {faqs.map((faq, index) => (
         <Fragment key={faq.question}>

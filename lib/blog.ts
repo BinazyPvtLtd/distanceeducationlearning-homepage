@@ -12,6 +12,7 @@ import submitIgnouAssignmentImage from "@/public/assets/submit-ignou-assignment_
 import aktuOddSemesterImage from "@/public/assets/AKTU Admit Card.webp";
 import BabasahebImage from "@/public/assets/dr.webp";
 import ignouExamFormImage from "@/public/assets/IGNOU Exam Form December.webp";
+import ignoudegree from "@/public/assets/hggg.webp";
 
 export const BLOG_SITE_URL = "https://distanceeducationlearning.com";
 export const BLOG_UPDATED_AT = "2026-12-05";
@@ -46,6 +47,34 @@ export const blogContact = { whatsappNumber: "919217310430" };
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "how-to-download-ignou-degree",
+    title: "How to Download IGNOU Degree Online",
+    metaTitle: "How to Download IGNOU Degree Online",
+    description:
+      "For any job, further studies, and any document-related work, the students of IGNOU might need a degree certificate. Therefore, it is important to know about the IGNOU degree documents download.",
+    keywords: [
+      "How to Download IGNOU Degree Online",
+      "Steps for IGNOU Digital Degree Download",
+      "IGNOU Degree Management System (IDMS)",
+      "How to Check IGNOU Degree Certificate Status",
+      "IGNOU Digital Degree vs Original Degree Certificate",
+    ],
+    category: "Student Guides",
+    bannerTitle: "How to Download IGNOU Degree Online",
+    image: {
+      src: ignoudegree.src,
+      alt: "How to Download IGNOU Degree Online",
+    },
+    gradient: "from-[#164e63] to-[#2563eb]",
+    quickAnswer: "",
+    source: {
+      label: "IGNOU website and designated certificate services",
+      href: "https://www.ignou.ac.in/",
+    },
+    publishedAt: "2026-12-07",
+    updatedAt: "2026-12-07",
+  },
+  {
     slug: "how-is-the-ignou-percentage-calculated",
     title: "How Is the IGNOU Percentage Calculated?",
     metaTitle: "How to Calculate IGNOU Percentage? Formula & Calculator",
@@ -53,11 +82,11 @@ export const blogPosts: BlogPost[] = [
       "Learn how to calculate IGNOU percentage using assignment and exam marks, with a free calculator, grade card steps and course-wise examples.",
     category: "Student Guides",
     bannerTitle: "IGNOU Percentage Calculation",
-    gradient: "from-[#164e63] to-[#2563eb]",
     image: {
-      src: igpercentage.src,
+      src: ignoudegree.src,
       alt: "how-is-the-ignou-percentage-calculated",
     },
+    gradient: "from-[#164e63] to-[#2563eb]",
     quickAnswer:
       "Check your programme's evaluation scheme first. For a course with 30% assignment and 70% term-end exam weightage, multiply the assignment percentage by 0.30 and the exam percentage by 0.70, then add them. Scores of 80 and 70 give 73%. Practical, project and overall programme rules may differ.",
     source: {
@@ -502,7 +531,7 @@ export const blogPosts: BlogPost[] = [
     category: "Admissions",
     bannerTitle: "BAOU Courses & Admissions",
     gradient: "from-[#1e3a8a] to-[#0e7490]",
-     image: {
+    image: {
       src: BabasahebImage.src,
       alt: "Dr. Babasaheb Ambedkar Open University courses and admissions guide",
     },

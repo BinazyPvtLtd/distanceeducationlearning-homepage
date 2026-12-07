@@ -13,6 +13,7 @@ export type ContentBlock =
 export type BlogContent = {
   blocks: ContentBlock[];
   toc: { id: string; title: string }[];
+  faqTitle?: string;
   faqs: { question: string; answer: string }[];
   readingMinutes: number;
 };
@@ -32,6 +33,7 @@ function parseContent(markdown: string): BlogContent {
   const faqs: BlogContent["faqs"] = [];
   const ids = new Map<string, number>();
   let inFaq = false;
+  let faqTitle: string | undefined;
   let currentFaq: BlogContent["faqs"][number] | undefined;
 
   for (let i = 0; i < lines.length; i++) {
@@ -42,6 +44,7 @@ function parseContent(markdown: string): BlogContent {
       const text = plainText(heading[2]);
       if (/frequently asked questions|^faqs\b|\bfaqs?$/i.test(text)) {
         inFaq = true;
+        faqTitle = text;
         continue;
       }
       if (inFaq) {
@@ -119,11 +122,12 @@ function parseContent(markdown: string): BlogContent {
   if (faqs.length)
     toc.push({
       id: "frequently-asked-questions",
-      title: "Frequently Asked Questions",
+      title: faqTitle ?? "Frequently Asked Questions",
     });
   return {
     blocks,
     toc,
+    faqTitle,
     faqs,
     readingMinutes: Math.max(
       1,
